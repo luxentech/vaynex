@@ -9,6 +9,13 @@
   <meta property="og:description" content="Modern luxury streetwear, heavyweight clothing, and minimalist monochrome accessories." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#0A0A0A" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="VAYNEX®" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <style>.vaynex-light .vaynex-brand-logo { filter: invert(1); }</style>
 
   <script type="application/ld+json">
   {
@@ -493,16 +500,8 @@
   <header id="site-header" class="site-header fixed top-0 left-0 right-0 z-40">
     <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
       
-      <a href="#hero" id="brand-logo" class="group flex items-center gap-3 focus:outline-none" aria-label="VAYNEX Home">
-        <svg class="w-7 h-7 sm:w-8 sm:h-8 text-white transition-transform duration-500 group-hover:scale-105 shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect x="0.75" y="0.75" width="34.5" height="34.5" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.35" />
-          <path d="M9.5 10.5H13.6L18.1 22.8L22.5 10.5H26.5L19.8 26.5H16.2L9.5 10.5Z" fill="currentColor" />
-          <path d="M16.6 10.5H19.4L18 14.3L16.6 10.5Z" fill="currentColor" fill-opacity="0.55" />
-        </svg>
-        <div class="flex items-baseline" dir="ltr">
-          <span class="font-display font-bold text-lg sm:text-xl tracking-[0.26em] text-white" style="font-family: 'Space Grotesk', sans-serif;">VAYNEX</span>
-          <span class="text-[10px] font-medium text-vaynex-gray ml-0.5 -translate-y-2 select-none">®</span>
-        </div>
+      <a href="#hero" id="brand-logo" class="group flex items-center focus:outline-none" aria-label="VAYNEX Home">
+        <img src="./assets/logo.png" alt="VAYNEX® — WEAR THE DIFFERENCE." draggable="false" class="vaynex-brand-logo h-9 sm:h-11 w-auto object-contain transition-transform duration-500 group-hover:scale-105 select-none" />
       </a>
 
       
@@ -1691,9 +1690,8 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08]">
         
         <div class="lg:col-span-4 space-y-4">
-          <div class="flex items-center gap-3">
-            <svg class="w-7 h-7 text-white" viewBox="0 0 36 36" fill="none"><rect x="0.75" y="0.75" width="34.5" height="34.5" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.35" /><path d="M9.5 10.5H13.6L18.1 22.8L22.5 10.5H26.5L19.8 26.5H16.2L9.5 10.5Z" fill="currentColor" /></svg>
-            <span class="font-display font-bold text-lg tracking-[0.26em] text-white" style="font-family: 'Space Grotesk', sans-serif;">VAYNEX®</span>
+          <div class="flex items-center">
+            <img src="./assets/logo.png" alt="VAYNEX® — WEAR THE DIFFERENCE." draggable="false" class="vaynex-brand-logo h-11 sm:h-12 w-auto object-contain select-none" />
           </div>
           <p data-i18n="footer.slogan" class="text-xs tracking-[0.22em] uppercase text-white/90">WEAR THE DIFFERENCE.</p>
           <p data-i18n="footer.brandDesc" class="text-xs font-light text-vaynex-gray leading-relaxed max-w-xs">

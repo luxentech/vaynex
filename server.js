@@ -40,6 +40,7 @@ const MIME = {
   '.js': 'application/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
@@ -53,6 +54,8 @@ function resolveProtectedFile(urlPath) {
   if (clean.includes('..') || clean.includes('\0') || /\/\.|^\./.test(clean)) return null;
   if (clean === '/' || clean === '/index.html') return path.join(DIST, 'index.html');
   if (clean === '/admin' || clean === '/admin/' || clean === '/admin.html') return path.join(DIST, 'admin.html');
+  if (clean === '/manifest.webmanifest') return path.join(__dirname, 'manifest.webmanifest');
+  if (clean === '/sw.js') return path.join(__dirname, 'sw.js');
   if (clean.startsWith('/assets/')) {
     const rel = clean.slice('/assets/'.length);
     if (!/^[a-zA-Z0-9._-]+\.(js|css|svg|png|jpg|webp|ico)$/.test(rel)) return null;

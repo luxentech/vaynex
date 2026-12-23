@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <style>.light-mode .vaynex-admin-logo { filter: invert(1); }</style>
   <title>VAYNEX® | Admin Dashboard & Management System</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -216,10 +219,9 @@
     
     <aside id="admin-sidebar" class="fixed lg:sticky top-0 start-0 z-50 h-screen w-64 bg-theme-surface border-e border-theme flex flex-col transition-all duration-200 -translate-x-full rtl:translate-x-full lg:translate-x-0 rtl:lg:translate-x-0 shrink-0">
       <div class="h-16 px-4 border-b border-theme flex items-center justify-between shrink-0">
-        <div class="flex items-center gap-3 min-w-0">
-          <div class="w-8 h-8 border border-theme-strong flex items-center justify-center font-display font-bold text-xs shrink-0">V</div>
+        <div class="flex items-center gap-2.5 min-w-0">
+          <img src="./assets/logo.png" alt="VAYNEX®" class="vaynex-admin-logo h-7 w-auto object-contain shrink-0 select-none" />
           <div class="brand-sub truncate">
-            <div class="font-display font-bold tracking-[0.22em] text-xs">VAYNEX®</div>
             <div id="sidebar-brand-sub" class="text-[9px] tracking-[0.18em] tracking-ar-reset text-theme-muted uppercase">ADMIN SYSTEM</div>
           </div>
         </div>
