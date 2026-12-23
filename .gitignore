@@ -1,0 +1,12 @@
+# Keep unminified source, dependencies, and secrets strictly local
+src/
+dist/
+node_modules/
+build.js
+.env
+.env.*
+*.map
+*.sql
+*.log
+.DS_Store
+Thumbs.db
