@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "node build.js",
+    "build": "echo Prebuilt production bundle ready",
+    "build:local": "node build.js",
     "start": "node server.js"
   },
   "keywords": [],
